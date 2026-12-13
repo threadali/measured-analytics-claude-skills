@@ -1,0 +1,12 @@
+{
+  "name": "measured-analytics",
+  "description": "Measure what matters with Claude analytics skills for GA4, tag setup, UTM rules, conversion tracking and dashboards.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Ali Sheikh",
+    "url": "https://rankarrow.com"
+  },
+  "homepage": "https://github.com/threadali/measured-analytics-claude-skills",
+  "repository": "https://github.com/threadali/measured-analytics-claude-skills",
+  "license": "MIT"
+}
