@@ -1,0 +1,7 @@
+event,trigger,parameters,key_event,purpose,owner,phase
+page_view,Every page load,page_location page_title,no,Traffic by page,automatic,launch
+generate_lead,Quote form accepted by the server,form_name service_type lead_value,yes,Leads by channel,developer,launch
+Phone Click,Tap on a tel link,link_text,yes,Calls by channel,developer,launch
+signup,Account created,method plan_name,yes,Sign ups by plan,developer,launch
+quote_calculator_completed_with_all_optional_fields,Last calculator step shown,service_type ga_step,no,Calculator use,developer,next
+purchase,Order confirmed by the server,transaction_id value currency items coupon,yes,Revenue by channel,developer,launch
