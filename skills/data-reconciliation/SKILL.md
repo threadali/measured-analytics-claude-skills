@@ -20,7 +20,7 @@ Two tools never agree, and they are not supposed to. Each counts different peopl
 ## The method
 1. **Align before comparing.** Work down the alignment table until both numbers mean the same thing.
 2. **Check the direction.** The expected gaps table says which side is normally higher. A gap in the wrong direction is a fault, not a difference.
-3. **Match record by record** when both sides can export ids. The script does this for orders.
+3. **Match record by record** when both sides can export ids. The script does this for orders. Run it, do not compare two lists by eye.
 4. **Find the pattern in what is missing.** By payment method, device, browser, country or day.
 5. **Build the bridge.** Start at the record number and subtract each explained cause until you reach the other number. What is left over is the finding.
 6. **Name the system of record** for each number and write it down.

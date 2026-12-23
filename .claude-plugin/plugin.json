@@ -1,12 +1,13 @@
 {
   "name": "measured-analytics",
-  "description": "Measure what matters with Claude analytics skills and agents for GA4, tag setup, UTM rules, conversion tracking and dashboards.",
-  "version": "0.1.0",
+  "description": "Claude analytics skills and agents that make your marketing numbers trustworthy. GA4 setup and audit, Google Tag Manager, ecommerce and conversion tracking, Consent Mode v2, server side tracking, UTM rules, AI traffic, tracking debugging, data reconciliation, funnels, attribution, GA4 BigQuery SQL, dashboards and reports. Install once and ask Claude Code in plain words.",
+  "version": "0.2.0",
   "author": {
     "name": "Ali Sheikh",
     "url": "https://rankarrow.com"
   },
   "homepage": "https://github.com/threadali/measured-analytics-claude-skills",
   "repository": "https://github.com/threadali/measured-analytics-claude-skills",
-  "license": "MIT"
+  "license": "MIT",
+  "keywords": ["analytics", "google analytics", "ga4", "claude skills", "google tag manager", "gtm", "conversion tracking", "ecommerce tracking", "consent mode", "server side tracking", "utm", "utm builder", "attribution", "funnel analysis", "bigquery", "ga4 bigquery", "dashboard", "looker studio", "marketing analytics", "analytics agent"]
 }

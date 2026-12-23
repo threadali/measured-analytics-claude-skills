@@ -1,6 +1,6 @@
 ---
 name: traffic-drop-analysis
-description: Diagnose a sudden drop or spike in traffic, leads or sales by first separating a real change from a tracking fault, then finding which channel, page, device or country explains it, matching the pattern to its likely cause and saying how sure the answer is, with a script that ranks segments by their share of the change. Use when asked why traffic dropped, why organic traffic, conversions, leads or revenue fell or spiked, whether a drop is real or a tracking problem, what happened on a given date in GA4, whether a Google update or a cookie banner caused a fall, or to investigate any anomaly in analytics.
+description: Diagnose a sudden drop or spike in traffic, leads or sales by first separating a real change from a tracking fault, then finding which channel, page, device or country explains it, matching the pattern to its likely cause and saying how sure the answer is, with a script that ranks segments by their share of the change. Use when asked why traffic dropped, why organic traffic, conversions, leads or revenue fell or spiked, whether a drop is real or a tracking problem, what happened on a given date in GA4, whether a Google update or a cookie banner caused a fall, or to investigate any anomaly in analytics. Use it whenever before and after numbers are shared, even when the sums look easy to do by hand, because it runs the breakdown script and tests whether every segment moved together.
 metadata:
   version: 1.0.0
 ---
@@ -21,7 +21,7 @@ When a number falls, the first answer people reach for is usually wrong. This sk
 1. **Size it properly.** Compare whole weeks with whole weeks. Then compare with the same days a year earlier to rule out season.
 2. **Ask whether it is real.** Use the real or measurement table. If the backend did not move, stop looking for a marketing cause.
 3. **Read the shape.** A cliff on one day points to something switched off or broken. A slope over weeks points to rankings, demand or competition.
-4. **Break it down** with the script. Channel first. Then split the largest mover again by landing page, device and country.
+4. **Break it down** with the script, even when the sums look easy. Channel first. Then split the largest mover again by landing page, device and country.
 5. **Match the pattern** to the causes table.
 6. **Look for a second source** that should show the same thing. Search Console for search, the ad account for paid, the send log for email.
 7. **State the cause and how sure you are**, with what would confirm it.
@@ -61,6 +61,12 @@ Reading             Concentrated. Start with Organic Search and split it again b
 ```
 
 Use `python3` where `python` is not found. When every sizeable segment falls by about the same percent, the script says so and points at tracking, consent, season or a site wide cause. Try `assets/sample-even-drop.csv` to see that reading.
+
+When the numbers were pasted into the chat, type them in and skip the file. Write each number without commas.
+
+```
+python scripts/change_breakdown.py --rows "Organic Search=18240,11310" "Paid Search=6120,6045" "Direct=5310,5488"
+```
 
 ## Patterns and likely causes
 | Pattern | Likely causes | Confirm with |

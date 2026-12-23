@@ -1,6 +1,6 @@
 ---
 name: funnel-analysis
-description: Analyse a conversion funnel from step counts, find the step that loses the most people by count and by rate, compare two segments such as phone and desktop with a significance check, and size what fixing the leak could be worth, with a script that does the sums. Use when asked for funnel analysis, where users drop off, checkout or signup funnel drop off, how to read a GA4 funnel exploration, which step to fix first, why one device or channel converts worse, or to work out step conversion rates from a list of counts.
+description: Analyse a conversion funnel from step counts, find the step that loses the most people by count and by rate, compare two segments such as phone and desktop with a significance check, and size what fixing the leak could be worth, with a script that does the sums. Use when asked for funnel analysis, where users drop off, checkout or signup funnel drop off, how to read a GA4 funnel exploration, which step to fix first, why one device or channel converts worse, or to work out step conversion rates from a list of counts. Use it whenever funnel counts are shared, even when the sums look easy to do by hand, because it runs the funnel script and its significance check.
 metadata:
   version: 1.0.0
 ---
@@ -20,7 +20,7 @@ A funnel shows where people stop. Read by eye it misleads, because the step with
 ## The method
 1. **Fix the definition.** People or sessions, the period, and whether a person must pass every step in order.
 2. **Check the counts are plausible.** A step with more people than the one before it means the funnel is open or a step is not tracked on every path.
-3. **Run the script.** Read the loss by count and the loss by rate. They often point at different steps.
+3. **Run the script**, even when the sums look easy. Read the loss by count and the loss by rate. They often point at different steps.
 4. **Compare segments.** Run both funnels through the script and read which step gaps are real.
 5. **Rule out tracking.** A cliff at one step in one browser is usually a broken event, not a broken page.
 6. **Size the prize.** What the weaker segment would gain at the stronger segment's step rate. An upper bound, not a forecast.

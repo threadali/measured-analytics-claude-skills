@@ -1,6 +1,6 @@
 ---
 name: utm-tracking
-description: Create a UTM naming convention, build campaign URLs and check a list of tagged links for mistakes that split or lose traffic in GA4, with a script that builds one link or lints a whole file and shows the GA4 channel each link will most likely land in. Use when asked for UTM parameters, a UTM builder or campaign URL, a UTM naming convention or taxonomy, how to tag email, social, QR code, influencer or ad links, why campaigns show as Unassigned, direct or (not set) in GA4, how to clean up messy source and medium values, or whether a link should have UTMs at all.
+description: Create a UTM naming convention, build campaign URLs and check a list of tagged links for mistakes that split or lose traffic in GA4, with a script that builds one link or lints a whole file and shows the GA4 channel each link will most likely land in. Use when asked for UTM parameters, a UTM builder or campaign URL, a UTM naming convention or taxonomy, how to tag email, social, QR code, influencer or ad links, why campaigns show as Unassigned, direct or (not set) in GA4, how to clean up messy source and medium values, or whether a link should have UTMs at all. Use it whenever tagged links are shared for checking, even when the mistakes look easy to spot, because it runs the lint script.
 metadata:
   version: 1.0.0
 ---
@@ -23,7 +23,7 @@ UTM tags are typed by many hands and read by one report. One capital letter make
 3. **Name sources as the place.** `facebook`, `newsletter`, `partner_name`. One spelling each.
 4. **Name campaigns to a pattern.** Date, goal, theme, such as `202612_leads_winter_offer`. The same campaign keeps the same name on every channel.
 5. **Build links with a tool, never by typing.** The script or one shared sheet.
-6. **Lint before sending.** Every batch of links, every time.
+6. **Lint before sending** with the script. Every batch of links, every time.
 7. **Check after launch.** The campaign shows in GA4 under the expected source, medium and channel within a day.
 8. **Keep a register.** Every link built, with date, owner and where it was used.
 
@@ -86,6 +86,12 @@ Verdict               Fix the errors before these links go out.
 ```
 
 Use `python3` where `python` is not found. The lint file is one URL on each line, or a CSV with a `url` column. Add a `found_on` column with the page that carries each link and it also catches tags on links inside your own site.
+
+For a few links pasted into the chat, skip the file.
+
+```
+python scripts/utm.py lint --url "https://example.com/sale?utm_source=Facebook&utm_medium=email&utm_campaign=sale"
+```
 
 ## Where not to use UTMs
 - **Links inside your own site.** A tagged banner on the homepage overwrites the real source of the visit. Track internal promotions with an event.

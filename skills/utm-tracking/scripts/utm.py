@@ -4,6 +4,7 @@
 Usage
     python utm.py build --url https://example.com/offer --source newsletter --medium email --campaign spring_sale
     python utm.py lint links.txt
+    python utm.py lint --url "https://example.com/?utm_source=x" --url "https://example.com/?utm_medium=y"
 
 lint reads one URL on each line, or a CSV with a column named "url". Add a
 column named "found_on" with the page that carries each link and it also
@@ -126,10 +127,16 @@ def read_urls(path):
 
 
 def cmd_lint(args):
-    try:
-        urls = read_urls(args.file)
-    except OSError as err:
-        print(f"Cannot read {args.file}: {err}")
+    if args.url:
+        urls = [(u, "") for u in args.url]
+    elif args.file:
+        try:
+            urls = read_urls(args.file)
+        except OSError as err:
+            print(f"Cannot read {args.file}: {err}")
+            return 2
+    else:
+        print("Give a file of links or use --url.")
         return 2
     findings = []
     spellings = {}
@@ -210,7 +217,8 @@ def main():
     b.add_argument("--id")
     b.set_defaults(func=cmd_build)
     l = sub.add_parser("lint", help="check a file of URLs")
-    l.add_argument("file")
+    l.add_argument("file", nargs="?")
+    l.add_argument("--url", action="append", help="a link to check, in place of a file. Can be given more than once")
     l.set_defaults(func=cmd_lint)
     args = parser.parse_args()
     return args.func(args)

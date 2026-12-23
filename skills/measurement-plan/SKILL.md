@@ -27,7 +27,7 @@ When line 2 is missing, ask "What decisions will this data inform?" as the first
 5. **Give each event its parameters.** Only the ones a report will be split by. Each custom parameter needs a custom dimension or it never shows in a report.
 6. **Mark the key events.** Only actions that mean money or a qualified step toward it. Most sites need two to five.
 7. **Give every row a purpose and an owner.** A row with no purpose is cut.
-8. **Run the checker**, fix what it flags, then split the rows into launch and next.
+8. **Run the checker** on every name, even when they look fine, fix what it flags, then split the rows into launch and next.
 
 ## KPI table
 | Decision | KPI | Exact definition | Read from | Baseline |
@@ -75,6 +75,12 @@ Verdict                    Fix the errors before anyone builds from this plan.
 ```
 
 Use `python3` where `python` is not found. The fixed rows read `phone_click`, `sign_up` and `quote_calculator_completed` with the parameter `calculator_step`.
+
+To check a few names before a plan exists, type them in.
+
+```
+python scripts/lint_tracking_plan.py --names "Quote Form Submit" signup phone_click
+```
 
 ## Rules that matter
 - Fewer events that people use beat a long list nobody reads. Ten well built events cover most lead sites.

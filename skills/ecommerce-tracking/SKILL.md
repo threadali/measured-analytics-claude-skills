@@ -24,7 +24,7 @@ Store tracking has one job. The orders and revenue in analytics should match the
 4. **Fire `purchase` from the confirmed order**, once, with the store's own order number as `transaction_id`.
 5. **Protect against repeats.** The confirmation page must not send the purchase again on reload, on back or from an email link.
 6. **Handle the payment redirect.** List the payment provider as an unwanted referral, and make sure people who never return to the site are still counted, from the server if needed.
-7. **Validate the payload** with the script, then place a real test order and follow it into GA4.
+7. **Validate the payload** with the script, even when it looks right, then place a real test order and follow it into GA4.
 8. **Reconcile a week** of orders with `data-reconciliation` before anyone reports revenue from GA4.
 
 ## The events

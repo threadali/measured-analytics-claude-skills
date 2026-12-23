@@ -4,9 +4,11 @@
 Usage
     python change_breakdown.py channels.csv
     python change_breakdown.py pages.csv --segment-col page --before-col last_month --after-col this_month
+    python change_breakdown.py --rows "Organic Search=18240,11310" "Paid Search=6120,6045" "Direct=5310,5488"
 
 The CSV has one row for each segment (channel, device, country, landing page)
-with its number before and after. Standard library only.
+with its number before and after. With --rows the numbers are typed in as
+Name=before,after and no file is needed. Standard library only.
 """
 import argparse
 import csv
@@ -19,20 +21,37 @@ def number(text):
 
 def main():
     parser = argparse.ArgumentParser(description="Which segments explain a change between two periods.")
-    parser.add_argument("file")
+    parser.add_argument("file", nargs="?")
+    parser.add_argument("--rows", nargs="+", metavar="NAME=BEFORE,AFTER",
+                        help="segments typed in directly, in place of a file")
     parser.add_argument("--segment-col", default="segment")
     parser.add_argument("--before-col", default="before")
     parser.add_argument("--after-col", default="after")
     parser.add_argument("--min-base", type=float, default=100,
                         help="below this starting number a percent change is flagged as a small base")
     args = parser.parse_args()
-    try:
-        with open(args.file, encoding="utf-8-sig", newline="") as fh:
-            raw = list(csv.DictReader(fh))
-    except OSError as err:
-        print(f"Cannot read {args.file}: {err}")
+    rows, raw = [], []
+    if args.rows:
+        for item in args.rows:
+            name, _, pair = item.rpartition("=")
+            parts = pair.replace(" ", "").split(",") if name else []
+            try:
+                if len(parts) != 2:
+                    raise ValueError
+                rows.append((name.strip(), float(parts[0]), float(parts[1])))
+            except ValueError:
+                print(f'Input problem. "{item}" needs the form Name=before,after with no commas inside the numbers.')
+                return 2
+    elif args.file:
+        try:
+            with open(args.file, encoding="utf-8-sig", newline="") as fh:
+                raw = list(csv.DictReader(fh))
+        except OSError as err:
+            print(f"Cannot read {args.file}: {err}")
+            return 2
+    else:
+        print("Give a CSV file or use --rows.")
         return 2
-    rows = []
     for line, r in enumerate(raw, start=2):
         r = {(k or "").strip(): (v or "").strip() for k, v in r.items()}
         try:

@@ -3,9 +3,11 @@
 
 Usage
     python lint_tracking_plan.py plan.csv
+    python lint_tracking_plan.py --names "Quote Form Submit" signup phone_click
 
 The CSV needs a column named "event". Optional columns are "parameters"
 (names split by a space, comma, semicolon or pipe) and "key_event" (yes or no).
+With --names the event names are typed in and no file is needed.
 Standard library only. Limits are those of a standard GA4 property.
 """
 import csv
@@ -66,15 +68,18 @@ def split_params(text):
 
 
 def main(argv):
-    if len(argv) != 2 or argv[1] in ("-h", "--help"):
+    if len(argv) < 2 or argv[1] in ("-h", "--help"):
         print(__doc__.strip())
         return 2
-    try:
-        with open(argv[1], encoding="utf-8-sig", newline="") as fh:
-            rows = list(csv.DictReader(fh))
-    except OSError as err:
-        print(f"Cannot read {argv[1]}: {err}")
-        return 2
+    if argv[1] == "--names":
+        rows = [{"event": name} for name in argv[2:]]
+    else:
+        try:
+            with open(argv[1], encoding="utf-8-sig", newline="") as fh:
+                rows = list(csv.DictReader(fh))
+        except OSError as err:
+            print(f"Cannot read {argv[1]}: {err}")
+            return 2
     if not rows or "event" not in {(k or "").strip().lower() for k in rows[0]}:
         print('The CSV needs a header row with a column named "event".')
         return 2

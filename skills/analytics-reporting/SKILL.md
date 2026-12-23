@@ -1,6 +1,6 @@
 ---
 name: analytics-reporting
-description: Write a weekly or monthly marketing performance report that leads with the conclusion, compares like for like periods, explains what drove each change, is honest about misses and ends with actions that have an owner and a date, with a script that works out period over period and year over year changes from daily data. Use when asked to write an analytics report, a monthly marketing or SEO report, a client report, a performance summary for a manager or board, to compare this month with last month or last year, to turn GA4 numbers into insights, or to explain what the numbers mean and what to do next.
+description: Write a weekly or monthly marketing performance report that leads with the conclusion, compares like for like periods, explains what drove each change, is honest about misses and ends with actions that have an owner and a date, with a script that works out period over period and year over year changes from daily data. Use when asked to write an analytics report, a monthly marketing or SEO report, a client report, a performance summary for a manager or board, to compare this month with last month or last year, to turn GA4 numbers into insights, or to explain what the numbers mean and what to do next. Use it whenever period totals or daily numbers are shared for a report, even when the percent changes look easy to do by hand, because it runs the comparison script.
 metadata:
   version: 1.0.0
 ---
@@ -19,7 +19,7 @@ A report is read by someone with five minutes who needs to know three things. Ar
 
 ## The method
 1. **Fix the periods.** Whole weeks. The current period against the one before and against the same days last year.
-2. **Work the numbers out** with the script or a sheet. Never by reading two screens and subtracting in your head.
+2. **Work the numbers out** with the script, even when the sums look easy. Never by reading two screens and subtracting in your head.
 3. **Sort each KPI** as ahead, on track or behind against its target or baseline.
 4. **Explain the two or three changes that matter.** For each, what moved, where exactly, why, and how sure you are.
 5. **Tie work to results** where the evidence allows, and say where it does not.
@@ -46,6 +46,12 @@ Note                  leads per sessions moved -0.08 percentage points against t
 ```
 
 Use `python3` where `python` is not found. The script warns when a period is not whole weeks, when days are missing and when a percent sits on a small base. Rates come from the period totals, never from averaging daily rates.
+
+When you only have totals for each period, type them in and skip the file. Write each number without commas.
+
+```
+python scripts/compare_periods.py --current sessions=30952 leads=711 --previous sessions=28918 leads=686 --last-year sessions=25178 leads=589 --ratio leads/sessions
+```
 
 ## The report on one page
 | Part | What it holds |
