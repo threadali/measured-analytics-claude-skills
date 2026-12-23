@@ -1,0 +1,14 @@
+{
+  "event": "purchase",
+  "ecommerce": {
+    "transaction_id": 10482,
+    "value": "129.90",
+    "currency": "usd",
+    "tax": 10.4,
+    "shipping": 5.0,
+    "items": [
+      { "item_id": "SKU-204", "item_name": "Oak side table", "price": 89.95, "quantity": 1 },
+      { "item_name": "Table lamp", "price": "39.95", "quantity": 1 }
+    ]
+  }
+}

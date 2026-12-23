@@ -1,0 +1,15 @@
+{
+  "event": "purchase",
+  "ecommerce": {
+    "transaction_id": "10482",
+    "value": 129.90,
+    "currency": "USD",
+    "tax": 10.40,
+    "shipping": 5.00,
+    "coupon": "WELCOME10",
+    "items": [
+      { "item_id": "SKU-204", "item_name": "Oak side table", "item_brand": "Northwood", "item_category": "Tables", "price": 89.95, "quantity": 1 },
+      { "item_id": "SKU-311", "item_name": "Table lamp", "item_brand": "Northwood", "item_category": "Lighting", "price": 39.95, "quantity": 1 }
+    ]
+  }
+}
