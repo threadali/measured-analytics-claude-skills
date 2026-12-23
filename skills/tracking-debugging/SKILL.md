@@ -9,7 +9,7 @@ metadata:
 
 A tracking fault sits in one of four places. The site, the container, the request or the property. Guessing across all four wastes hours. This skill follows one event along the chain and stops at the first link that is wrong.
 
-**Source.** By Ali Sheikh, Rank Arrow ([rankarrow.com](https://rankarrow.com)).
+**Source.** By Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in four lines)
 1. The symptom as expected against actual. "One lead event for each form send, GA4 shows two."

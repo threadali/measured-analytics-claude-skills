@@ -9,7 +9,7 @@ metadata:
 
 Store tracking has one job. The orders and revenue in analytics should match the store closely enough to steer by. This skill sets the events, the exact payloads and the checks that keep a purchase from being lost or counted twice.
 
-**Source.** By Ali Sheikh, Rank Arrow ([rankarrow.com](https://rankarrow.com)).
+**Source.** By Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in four lines)
 1. The platform and who controls the checkout. Hosted checkout, plugin or custom code.

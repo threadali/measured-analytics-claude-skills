@@ -251,9 +251,9 @@ No. Every skill returns a plan, a sheet, a query or a report for you to review. 
 
 Yes. The skills are MIT licensed. You only need your own Claude plan.
 
-## More Claude skills from Rank Arrow
+## More Claude skills like these
 
-All sets install the same way and work together. The hub that lists them all is [Rank Arrow · Claude Skills](https://github.com/threadali/claude-marketing-skills).
+All sets install the same way and work together. The hub that lists them all is [360 Marketing · Claude Skills](https://github.com/threadali/claude-marketing-skills).
 
 | Skill set | What it helps with |
 |---|---|
@@ -283,6 +283,6 @@ Ideas and fixes are welcome as issues or pull requests. Run `python scripts/vali
 
 ## Credits
 
-Made by Ali Sheikh. [Rank Arrow](https://rankarrow.com) · [LinkedIn](https://www.linkedin.com/in/thread-ali/) · [YouTube](https://www.youtube.com/@AliSheikhSEO) · [Facebook](https://www.facebook.com/AliSheikhSEO/)
+Made by Ali Sheikh. [Website](https://rankarrow.com) · [LinkedIn](https://www.linkedin.com/in/thread-ali/) · [YouTube](https://www.youtube.com/@AliSheikhSEO) · [Facebook](https://www.facebook.com/AliSheikhSEO/)
 
 **License** [MIT](LICENSE)

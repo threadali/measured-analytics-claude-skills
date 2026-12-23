@@ -9,7 +9,7 @@ metadata:
 
 The export gives you every event as a raw row, with no sampling and no row limits. It also gives you none of the interface's convenience. Sessions, sources and revenue have to be built by hand, and a careless query scans the whole history and bills for it. This skill writes the query, keeps it cheap and checks it against the interface.
 
-**Source.** By Ali Sheikh, Rank Arrow ([rankarrow.com](https://rankarrow.com)).
+**Source.** By Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in four lines)
 1. The question in plain words and the dates.

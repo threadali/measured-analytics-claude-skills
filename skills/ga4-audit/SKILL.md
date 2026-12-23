@@ -9,7 +9,7 @@ metadata:
 
 Most GA4 properties were set up once and never checked. An audit answers one question for the owner. Which of these numbers can I act on today, and what must be fixed before I trust the rest.
 
-**Source.** By Ali Sheikh, Rank Arrow ([rankarrow.com](https://rankarrow.com)).
+**Source.** By Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in four lines)
 1. The property, the site and every domain in the journey.

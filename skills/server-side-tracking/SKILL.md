@@ -9,7 +9,7 @@ metadata:
 
 Server side tracking moves part of the measurement from the visitor's browser to a server you control. It recovers some lost signal and gives you control over what each vendor receives. It also costs money and attention every month, so the first job is to decide whether it pays.
 
-**Source.** By Ali Sheikh, Rank Arrow ([rankarrow.com](https://rankarrow.com)).
+**Source.** By Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in four lines)
 1. Monthly ad spend by platform and how much of the budget is steered by platform conversions.

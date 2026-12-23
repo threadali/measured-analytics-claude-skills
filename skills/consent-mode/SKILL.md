@@ -11,7 +11,7 @@ A cookie banner that is not wired to the tags does one of two things. It tracks 
 
 This is a technical method, not legal advice. Which visitors must be asked, and for what, is a legal question for the business.
 
-**Source.** By Ali Sheikh, Rank Arrow ([rankarrow.com](https://rankarrow.com)).
+**Source.** By Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in four lines)
 1. Where the visitors are and where the business has decided consent is required.
