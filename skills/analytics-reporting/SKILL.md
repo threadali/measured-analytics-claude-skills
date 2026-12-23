@@ -9,7 +9,7 @@ metadata:
 
 A report is read by someone with five minutes who needs to know three things. Are we on track, why, and what happens next. Most reports answer with forty charts. This skill writes one page that a busy owner can act on, with every number worked out, not read off a screen.
 
-**Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
+**Source.** By Ali Sheikh, Rank Arrow ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in four lines)
 1. Who reads it and what they decide from it.

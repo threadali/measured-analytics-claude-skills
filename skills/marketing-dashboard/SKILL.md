@@ -9,7 +9,7 @@ metadata:
 
 A dashboard is one screen that answers one question at a glance. Most fail because they answer none. Thirty tiles, no comparisons, six chart types. This skill designs the screen from the question down and checks it before anyone builds.
 
-**Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
+**Source.** By Ali Sheikh, Rank Arrow ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in four lines)
 1. Who looks at it, how often and what they do after looking.

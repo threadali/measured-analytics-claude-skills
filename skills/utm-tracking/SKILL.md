@@ -9,7 +9,7 @@ metadata:
 
 UTM tags are typed by many hands and read by one report. One capital letter makes a second row, one wrong medium sends a campaign to Unassigned, and nobody notices until the monthly numbers are split in three. This skill sets one convention and checks links before they go out.
 
-**Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
+**Source.** By Ali Sheikh, Rank Arrow ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in four lines)
 1. The channels that send traffic. Email, social, paid, partners, print, messaging.

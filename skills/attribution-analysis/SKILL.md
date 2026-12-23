@@ -9,7 +9,7 @@ metadata:
 
 Every ad platform marks its own homework, and analytics tools only see clicks. No report tells you what would have happened without a channel. This skill puts the claims side by side, anchors them to real revenue and ends with a budget decision and how sure it is.
 
-**Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
+**Source.** By Ali Sheikh, Rank Arrow ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in four lines)
 1. The decision. Which budget might move, from where to where, and by how much.

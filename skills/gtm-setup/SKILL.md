@@ -9,7 +9,7 @@ metadata:
 
 A container is a small program that runs on every page of the site. Treat it like one. This skill builds it from a written contract with the developers, names things so the next person can read them, and tests before publishing.
 
-**Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
+**Source.** By Ali Sheikh, Rank Arrow ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in four lines)
 1. The site, its platform and whether pages reload or the site is a single page app.

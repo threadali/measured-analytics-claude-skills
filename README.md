@@ -191,7 +191,7 @@ Top two movers      Organic Search and Paid Search are 97% of the gross drop
 Reading             Concentrated. Start with Organic Search and split it again by page, device or campaign.
 ```
 
-Then it answered. The drop is real, because store orders fell and they do not depend on analytics. It sits in one channel, so an outage or a tracking fault is ruled out. It did not name a cause it could not prove. It gave a table of what to look for in Search Console and what each finding would mean, told the owner not to rewrite pages yet, and listed what it had not checked. The full reply, unedited, is in [docs/examples/first-traffic-drop-analysis.md](docs/examples/first-traffic-drop-analysis.md).
+Then it answered. The drop is likely real, because store orders fell and they do not depend on analytics. It sits in one channel, so an outage or a general tracking fault is unlikely. It did not name a cause it could not prove. It gave a table of what to look for in Search Console and what each finding would mean, told the owner not to rewrite pages yet, and listed what it had not checked. The full reply, unedited, is in [docs/examples/first-traffic-drop-analysis.md](docs/examples/first-traffic-drop-analysis.md).
 
 ## How it behaves
 
@@ -275,7 +275,7 @@ All sets install the same way and work together. The hub that lists them all is 
 
 ## Why I built this
 
-I run an SEO and marketing agency, and the first thing we find on most new accounts is that the numbers cannot be trusted. Page views counted twice, sales credited to the payment page, three spellings of the same campaign. These are the checks my team runs before we report a single number. I wanted Claude to work the same way, sums done by script and honest about what it could not check.
+I run an SEO and marketing agency, and a report is only as good as the tracking under it. Page views counted twice, sales credited to the payment page, three spellings of the same campaign. Any one of them can make a report wrong. I wanted Claude to check for these before it reports a number, with the sums done by script and honest about what it could not check.
 
 ## Contributing
 

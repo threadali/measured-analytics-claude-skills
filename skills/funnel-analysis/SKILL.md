@@ -9,7 +9,7 @@ metadata:
 
 A funnel shows where people stop. Read by eye it misleads, because the step with the worst rate is often not the step losing the most people. This skill works the numbers out, compares segments fairly and says which leak to look at first.
 
-**Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
+**Source.** By Ali Sheikh, Rank Arrow ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in four lines)
 1. The funnel. Its steps in order and the final action that counts.

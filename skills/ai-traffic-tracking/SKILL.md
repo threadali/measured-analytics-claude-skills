@@ -9,7 +9,7 @@ metadata:
 
 Part of the traffic from AI assistants is easy to see, part is hidden in Direct and part is counted as ordinary Google search. This skill measures the part that can be measured, shows which pages earn it and says plainly what stays invisible.
 
-**Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
+**Source.** By Ali Sheikh, Rank Arrow ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in four lines)
 1. The property and the period to look at. At least 90 days, because the numbers are small.

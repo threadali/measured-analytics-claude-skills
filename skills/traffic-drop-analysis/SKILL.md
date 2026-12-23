@@ -9,7 +9,7 @@ metadata:
 
 When a number falls, the first answer people reach for is usually wrong. This skill works in a fixed order. Is it real, where exactly is it, what pattern does it match, how sure are we. It ends with one cause and its evidence, or an honest shortlist.
 
-**Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
+**Source.** By Ali Sheikh, Rank Arrow ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in four lines)
 1. The number that moved, by how much and from which date.

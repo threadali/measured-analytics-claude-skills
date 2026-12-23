@@ -9,7 +9,7 @@ metadata:
 
 Tracking that starts from the tool collects everything and answers nothing. This skill starts from the decisions the business has to make and works down to a table a developer can build from and a marketer can read.
 
-**Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
+**Source.** By Ali Sheikh, Rank Arrow ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in four lines)
 1. The business and how it earns. Leads, orders, bookings, subscriptions or ad views.

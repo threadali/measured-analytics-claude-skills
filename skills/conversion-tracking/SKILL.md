@@ -9,7 +9,7 @@ metadata:
 
 Analytics tells you what happened. An ad platform's conversions tell its bidding what to chase. Feed it late, doubled or junk signals and it spends your money chasing the wrong people. This skill sets a clean signal for each platform and proves it arrives.
 
-**Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
+**Source.** By Ali Sheikh, Rank Arrow ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in four lines)
 1. The platforms in use and the monthly spend on each.

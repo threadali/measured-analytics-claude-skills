@@ -9,7 +9,7 @@ metadata:
 
 A new GA4 property works out of the box and is wrong in about ten places. Most of those settings do not apply backwards, so the order matters and the first day matters most.
 
-**Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
+**Source.** By Ali Sheikh, Rank Arrow ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in four lines)
 1. The sites and apps to measure and every domain a visitor crosses on the way to a sale or lead. Checkout, booking tool, payment page.

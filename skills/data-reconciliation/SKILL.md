@@ -9,7 +9,7 @@ metadata:
 
 Two tools never agree, and they are not supposed to. Each counts different people, on different dates, by different rules. The job is to line the definitions up, explain the gap that remains and name one system of record for each number.
 
-**Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
+**Source.** By Ali Sheikh, Rank Arrow ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in four lines)
 1. The two numbers that disagree, with the tool, the report and the dates for each.
