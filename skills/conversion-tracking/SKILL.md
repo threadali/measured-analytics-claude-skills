@@ -34,7 +34,7 @@ Analytics tells you what happened. An ad platform's conversions tell its bidding
 | Meta | Pixel | Conversions API | `fbclid`, kept in the `_fbc` cookie | Same event name and `event_id` from both sides | Events Manager test events |
 | LinkedIn | Insight Tag | Conversions API | `li_fat_id` | Event id from both sides | Campaign Manager conversion status |
 | TikTok | Pixel | Events API | `ttclid` | Same `event_id` from both sides | Events Manager test events |
-| Microsoft Ads | UET tag | Offline conversion import | `msclkid` | Order id on the goal | UET Tag Helper and goal status |
+| Microsoft Ads | UET tag | Offline conversion import | `msclkid` | The goal's count setting, unique or all | UET Tag Helper and goal status |
 
 ## Primary or observe only
 | Situation | Setting |
