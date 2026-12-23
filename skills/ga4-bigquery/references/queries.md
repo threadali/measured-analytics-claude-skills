@@ -82,7 +82,7 @@ ORDER BY sessions DESC;
 ```
 
 ## Orders and revenue
-Keeps the first event for each order id, so a purchase sent twice counts once.
+Keeps the first event for each order id, so a purchase sent twice counts once. Purchases with a missing, empty or `(not set)` id are left out, so count those separately before you trust the total.
 
 ```sql
 WITH purchases AS (
@@ -97,7 +97,7 @@ WITH purchases AS (
   FROM `your-project.analytics_123456789.events_*`
   WHERE _TABLE_SUFFIX BETWEEN '20261101' AND '20261128'
     AND event_name = 'purchase'
-    AND ecommerce.transaction_id IS NOT NULL
+    AND ecommerce.transaction_id NOT IN ('', '(not set)')
 )
 SELECT
   PARSE_DATE('%Y%m%d', event_date) AS day,
@@ -117,6 +117,7 @@ SELECT
 FROM `your-project.analytics_123456789.events_*`
 WHERE _TABLE_SUFFIX BETWEEN '20261101' AND '20261128'
   AND event_name = 'purchase'
+  AND ecommerce.transaction_id NOT IN ('', '(not set)')
 GROUP BY transaction_id
 HAVING COUNT(*) > 1
 ORDER BY times_sent DESC;
