@@ -6,8 +6,8 @@
     "name": "Ali Sheikh",
     "url": "https://rankarrow.com"
   },
-  "homepage": "https://github.com/threadali/measured-analytics-claude-skills",
-  "repository": "https://github.com/threadali/measured-analytics-claude-skills",
+  "homepage": "https://github.com/threadali/claude-ga4-analytics",
+  "repository": "https://github.com/threadali/claude-ga4-analytics",
   "license": "MIT",
   "keywords": ["analytics", "google analytics", "ga4", "claude skills", "google tag manager", "gtm", "conversion tracking", "ecommerce tracking", "consent mode", "server side tracking", "utm", "utm builder", "attribution", "funnel analysis", "bigquery", "ga4 bigquery", "dashboard", "looker studio", "marketing analytics", "analytics agent"]
 }

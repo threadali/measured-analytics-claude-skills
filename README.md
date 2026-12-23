@@ -26,7 +26,7 @@ Claude analytics skills for Claude Code that make your marketing numbers trustwo
 In Claude Code run
 
 ```
-/plugin marketplace add threadali/measured-analytics-claude-skills
+/plugin marketplace add threadali/claude-ga4-analytics
 /plugin install measured-analytics@measured-analytics
 ```
 
@@ -35,10 +35,10 @@ Then just ask. "Audit our GA4 setup", "Why does GA4 not match Shopify", "Build a
 Prefer plain files? Copy the skills and agents into your Claude folder instead.
 
 ```
-git clone https://github.com/threadali/measured-analytics-claude-skills
+git clone https://github.com/threadali/claude-ga4-analytics
 mkdir -p ~/.claude/skills ~/.claude/agents
-cp -r measured-analytics-claude-skills/skills/* ~/.claude/skills/
-cp measured-analytics-claude-skills/agents/*.md ~/.claude/agents/
+cp -r claude-ga4-analytics/skills/* ~/.claude/skills/
+cp claude-ga4-analytics/agents/*.md ~/.claude/agents/
 ```
 
 ## The 18 analytics skills
@@ -253,25 +253,25 @@ Yes. The skills are MIT licensed. You only need your own Claude plan.
 
 ## More Claude skills from Rank Arrow
 
-All sets install the same way and work together. The hub that lists them all is [Rank Arrow · Claude Skills](https://github.com/threadali/rankarrow-claude-skills).
+All sets install the same way and work together. The hub that lists them all is [Rank Arrow · Claude Skills](https://github.com/threadali/claude-marketing-skills).
 
 | Skill set | What it helps with |
 |---|---|
-| [Page One](https://github.com/threadali/page-one-seo-claude-skills) | SEO from first audit to page one |
-| [Answerable](https://github.com/threadali/answerable-aeo-claude-skills) | AEO and getting named in AI answers |
-| [Click Magnet](https://github.com/threadali/click-magnet-ads-claude-skills) | Paid ads |
-| [Converted](https://github.com/threadali/converted-cro-claude-skills) | Conversion rate optimization and A/B tests |
-| [Human Touch](https://github.com/threadali/human-touch-copywriting-claude-skills) | Copywriting that reads like a person |
-| [Inbox Ready](https://github.com/threadali/inbox-ready-email-claude-skills) | Email marketing |
-| [Fast Lane](https://github.com/threadali/fast-lane-performance-claude-skills) | Web performance and Core Web Vitals |
-| [Pixel Perfect](https://github.com/threadali/pixel-perfect-design-claude-skills) | Design |
-| [Ship It](https://github.com/threadali/ship-it-webdev-claude-skills) | Web development |
-| [Feed Worthy](https://github.com/threadali/feed-worthy-social-claude-skills) | Social media content |
-| [Press Worthy](https://github.com/threadali/press-worthy-pr-claude-skills) | Digital PR and earned coverage |
-| [Pipeline Full](https://github.com/threadali/pipeline-full-sales-claude-skills) | Sales |
-| [Scroll Stopper](https://github.com/threadali/scroll-stopper-video-claude-skills) | Short video |
-| [SEO Agency Autopilot](https://github.com/threadali/seo-agency-autopilot-claude-skills) | Running an SEO agency day to day |
-| [Locked Down](https://github.com/threadali/locked-down-security-claude-skills) | Security |
+| [Page One](https://github.com/threadali/claude-seo-skills) | SEO from first audit to page one |
+| [Answerable](https://github.com/threadali/claude-aeo) | AEO and getting named in AI answers |
+| [Click Magnet](https://github.com/threadali/claude-ads-skills) | Paid ads |
+| [Converted](https://github.com/threadali/claude-cro) | Conversion rate optimization and A/B tests |
+| [Human Touch](https://github.com/threadali/claude-copywriting) | Copywriting that reads like a person |
+| [Inbox Ready](https://github.com/threadali/claude-email-marketing) | Email marketing |
+| [Fast Lane](https://github.com/threadali/claude-page-speed) | Web performance and Core Web Vitals |
+| [Pixel Perfect](https://github.com/threadali/claude-design-skills) | Design |
+| [Ship It](https://github.com/threadali/claude-web-dev) | Web development |
+| [Feed Worthy](https://github.com/threadali/claude-social-media) | Social media content |
+| [Press Worthy](https://github.com/threadali/claude-digital-pr) | Digital PR and earned coverage |
+| [Pipeline Full](https://github.com/threadali/claude-sales-skills) | Sales |
+| [Scroll Stopper](https://github.com/threadali/claude-video-skills) | Short video |
+| [SEO Agency Autopilot](https://github.com/threadali/claude-seo-agency) | Running an SEO agency day to day |
+| [Locked Down](https://github.com/threadali/claude-website-security) | Security |
 
 ## Why I built this
 
