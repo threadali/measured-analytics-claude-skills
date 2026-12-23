@@ -1,0 +1,24 @@
+{
+  "skill_name": "funnel-analysis",
+  "should_trigger": [
+    "where do users drop off in our signup funnel",
+    "analyse our checkout funnel, 12400 product views, 1860 carts, 930 checkouts, 412 orders",
+    "why does mobile convert worse than desktop through checkout",
+    "how do I read a GA4 funnel exploration",
+    "which funnel step should we fix first"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "why did traffic drop",
+      "belongs_to": "traffic-drop-analysis"
+    },
+    {
+      "prompt": "set up checkout step tracking in GA4",
+      "belongs_to": "ecommerce-tracking"
+    },
+    {
+      "prompt": "write the copy for our pricing page",
+      "belongs_to": "none"
+    }
+  ]
+}

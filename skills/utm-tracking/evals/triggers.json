@@ -1,0 +1,24 @@
+{
+  "skill_name": "utm-tracking",
+  "should_trigger": [
+    "build a utm link for our newsletter",
+    "create a utm naming convention for the team",
+    "why do our campaigns show as unassigned in GA4",
+    "check these campaign urls for utm mistakes",
+    "how should we tag QR codes and influencer links"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "which channel should get credit for sales",
+      "belongs_to": "attribution-analysis"
+    },
+    {
+      "prompt": "how do I track chatgpt traffic in GA4",
+      "belongs_to": "ai-traffic-tracking"
+    },
+    {
+      "prompt": "set up cross domain tracking",
+      "belongs_to": "ga4-setup"
+    }
+  ]
+}

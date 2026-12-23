@@ -1,0 +1,24 @@
+{
+  "skill_name": "tracking-debugging",
+  "should_trigger": [
+    "our form submit event is not firing",
+    "page views are doubled in GA4",
+    "this parameter shows (not set) in reports",
+    "the tag works in preview mode but not live",
+    "GA4 stopped collecting data yesterday"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "audit the whole GA4 property",
+      "belongs_to": "ga4-audit"
+    },
+    {
+      "prompt": "why did leads drop 30 percent this month",
+      "belongs_to": "traffic-drop-analysis"
+    },
+    {
+      "prompt": "GA4 revenue does not match our backend",
+      "belongs_to": "data-reconciliation"
+    }
+  ]
+}

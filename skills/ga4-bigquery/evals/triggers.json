@@ -1,0 +1,24 @@
+{
+  "skill_name": "ga4-bigquery",
+  "should_trigger": [
+    "write a bigquery query for GA4 sessions by source medium",
+    "how do I unnest event_params",
+    "bigquery numbers do not match GA4",
+    "build a funnel in SQL from the GA4 export",
+    "my GA4 bigquery queries cost too much"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "link GA4 to bigquery and the other google products",
+      "belongs_to": "ga4-setup"
+    },
+    {
+      "prompt": "optimise this postgres query for our app",
+      "belongs_to": "none"
+    },
+    {
+      "prompt": "where do users drop off, here are the step counts",
+      "belongs_to": "funnel-analysis"
+    }
+  ]
+}

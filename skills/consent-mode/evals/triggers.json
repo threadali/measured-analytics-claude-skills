@@ -1,0 +1,24 @@
+{
+  "skill_name": "consent-mode",
+  "should_trigger": [
+    "set up consent mode v2",
+    "GA4 traffic dropped right after we added a cookie banner",
+    "google ads says the ad_user_data consent signal is missing",
+    "how do I check our tags respect cookie consent",
+    "connect our cookie banner to google tag manager"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "write a privacy policy for our website",
+      "belongs_to": "none"
+    },
+    {
+      "prompt": "why did organic traffic drop in march",
+      "belongs_to": "traffic-drop-analysis"
+    },
+    {
+      "prompt": "set up server side tagging",
+      "belongs_to": "server-side-tracking"
+    }
+  ]
+}

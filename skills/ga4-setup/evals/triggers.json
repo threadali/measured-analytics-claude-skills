@@ -1,0 +1,24 @@
+{
+  "skill_name": "ga4-setup",
+  "should_trigger": [
+    "set up GA4 for our new website",
+    "what settings should I change after creating a GA4 property",
+    "how do I exclude our office traffic from Google Analytics",
+    "set up cross domain tracking between our site and the booking tool in GA4",
+    "how do I mark an event as a key event in GA4"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "audit our GA4 property, I inherited it and do not trust it",
+      "belongs_to": "ga4-audit"
+    },
+    {
+      "prompt": "create a trigger in tag manager for the contact form",
+      "belongs_to": "gtm-setup"
+    },
+    {
+      "prompt": "write a bigquery query for sessions by source",
+      "belongs_to": "ga4-bigquery"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "skill_name": "ga4-audit",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I took over marketing at a furniture store. In GA4 the engagement rate is 98 percent, the payment provider is our top source of revenue and GA4 shows 9 percent fewer orders than the store. Retention is on the default. Can I trust this data for next quarter's ad budget?",
+      "expected_output": "Ranked findings with evidence and severity, and a trust verdict by family of numbers.",
+      "assertions": [
+        "Identifies the very high engagement rate as a sign the tag fires twice or page views are double counted",
+        "Says the payment provider should be added to unwanted referrals and that channel credit for revenue cannot be trusted until then",
+        "Flags the 2 month data retention default and says to set 14 months",
+        "Treats a 9 percent order gap as within a normal range or explains it by consent and blockers rather than as the main fault",
+        "Ends with a verdict on which numbers can be trusted, such as traffic totals, channel split, orders and revenue",
+        "Ranks the fixes or says which to do first"
+      ],
+      "files": []
+    }
+  ]
+}

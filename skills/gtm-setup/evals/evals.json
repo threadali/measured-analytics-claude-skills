@@ -1,0 +1,18 @@
+{
+  "skill_name": "gtm-setup",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We have a quote form that submits without reloading the page. I want a GA4 event in Google Tag Manager when someone really sends it. Right now I have a click trigger on the Send button. Give me the proper setup.",
+      "expected_output": "A dataLayer push for the developer, the variables, a custom event trigger, the GA4 event tag and a preview test.",
+      "assertions": [
+        "Says the click trigger counts attempts and failed sends, and recommends firing on confirmed success",
+        "Gives a dataLayer.push code example with an event name and at least one parameter",
+        "Specifies a Custom Event trigger that matches the pushed event name",
+        "Specifies a GA4 event tag with its parameters mapped from data layer variables",
+        "Describes how to test in preview and in GA4 DebugView, including that the tag fires once"
+      ],
+      "files": []
+    }
+  ]
+}

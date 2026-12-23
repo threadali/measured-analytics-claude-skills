@@ -1,0 +1,18 @@
+{
+  "skill_name": "funnel-analysis",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Checkout funnel last month. Desktop: 900 carts, 540 checkouts, 324 orders. Phone: 2,100 carts, 1,050 checkouts, 420 orders. Where is the problem?",
+      "expected_output": "Step rates for each device, the real gaps, the biggest leak and an upper bound on the prize.",
+      "assertions": [
+        "Gives desktop step rates of 60 percent and 60 percent and phone step rates of 50 percent and 40 percent",
+        "Identifies the phone checkout to purchase step as the largest gap",
+        "Says the gaps are statistically real or passes a significance check",
+        "Sizes the prize, about 210 more orders if phone matched desktop at that step, and calls it an upper bound",
+        "Says to check tracking or look at the phone payment step next"
+      ],
+      "files": []
+    }
+  ]
+}

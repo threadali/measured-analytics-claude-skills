@@ -1,0 +1,18 @@
+{
+  "skill_name": "ai-traffic-tracking",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "How do I see how much traffic ChatGPT and Perplexity send us in GA4, and can I see AI Overviews clicks there too?",
+      "expected_output": "A channel group rule with a regex, a report to build and what cannot be counted.",
+      "assertions": [
+        "Gives a regex or rule on session source that includes chatgpt and perplexity",
+        "Says to create a custom channel group or an equivalent report or filter",
+        "Says AI Overviews or AI Mode clicks count as Google organic and cannot be separated in GA4",
+        "Says some AI visits arrive with no referrer and land in Direct",
+        "Advises reading small numbers as counts or cautions about small samples"
+      ],
+      "files": []
+    }
+  ]
+}

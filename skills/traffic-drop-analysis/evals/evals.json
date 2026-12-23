@@ -1,0 +1,19 @@
+{
+  "skill_name": "traffic-drop-analysis",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Sessions fell from 34,020 to 27,174 week on week. Organic Search went from 18,240 to 11,310. Paid Search 6,120 to 6,045, Direct 5,310 to 5,488, Email 2,140 to 2,096. Orders in the store fell too. What happened?",
+      "expected_output": "A sized drop, real versus measurement, the breakdown showing organic search, the next split and a confidence level.",
+      "assertions": [
+        "States the total drop as about 6,846 sessions or about 20 percent",
+        "Identifies Organic Search as the source of nearly all of the drop",
+        "Concludes the drop is real rather than a tracking fault because store orders fell too or because only one channel moved",
+        "Says to check Search Console or to split organic by landing page as the next step",
+        "Gives a confidence level or says what would confirm the cause",
+        "Does not claim a specific cause such as a Google update as certain"
+      ],
+      "files": []
+    }
+  ]
+}

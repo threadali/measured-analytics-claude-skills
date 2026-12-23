@@ -1,0 +1,19 @@
+{
+  "skill_name": "marketing-dashboard",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Design a dashboard for our lead generation business. The owner looks at it every Monday. Sources are GA4, Google Ads and the CRM.",
+      "expected_output": "A dashboard type, one question, a layout, tiles with comparisons and a checklist.",
+      "assertions": [
+        "States the one question the dashboard answers",
+        "Proposes three to five KPI tiles in the top row",
+        "Gives each KPI a comparison such as previous period, last year or target",
+        "Includes a layout sketch or an ordered list of sections",
+        "Picks chart types by the question they answer and avoids pies, gauges or dual axes",
+        "Includes a note on data freshness or a pre ship checklist"
+      ],
+      "files": []
+    }
+  ]
+}

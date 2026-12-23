@@ -1,0 +1,19 @@
+{
+  "skill_name": "attribution-analysis",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Last month we spent 9,000 on Meta and 6,000 on Google Ads. The store took 500 orders worth 60,000. Meta claims 310 orders and Google Ads claims 280. Should I move budget from Meta to Google since Google's numbers look better?",
+      "expected_output": "The over claim, blended measures, a reading of each platform and a test before moving budget.",
+      "assertions": [
+        "Notes the platforms claim 590 orders against 500 real ones, about 118 percent",
+        "Works out revenue divided by total ad spend as 4.0",
+        "Says platform claims cannot be added together or compared across platforms",
+        "Does not recommend a large budget move on this evidence alone",
+        "Recommends a holdout, pause test or similar to find what Meta truly adds",
+        "Mentions attribution windows, view through credit or branded search as reasons the claims differ"
+      ],
+      "files": []
+    }
+  ]
+}

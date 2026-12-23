@@ -1,0 +1,24 @@
+{
+  "skill_name": "gtm-setup",
+  "should_trigger": [
+    "set up google tag manager on our wordpress site",
+    "write the dataLayer push for our contact form",
+    "how do I track a button click in GTM",
+    "our GTM container is a mess, help me organise it",
+    "create a trigger and a GA4 event tag for newsletter signups"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "set up Google Ads conversion tracking for purchases",
+      "belongs_to": "conversion-tracking"
+    },
+    {
+      "prompt": "wire our cookie banner to consent mode v2",
+      "belongs_to": "consent-mode"
+    },
+    {
+      "prompt": "my tag fires in preview but nothing shows in GA4",
+      "belongs_to": "tracking-debugging"
+    }
+  ]
+}

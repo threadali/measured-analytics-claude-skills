@@ -1,0 +1,24 @@
+{
+  "skill_name": "conversion-tracking",
+  "should_trigger": [
+    "set up Google Ads conversion tracking for our lead form",
+    "Meta ads manager shows zero conversions but we got sales",
+    "should I import GA4 key events into Google Ads or use the Google Ads tag",
+    "set up enhanced conversions",
+    "how do we send qualified leads from our CRM back to Google Ads"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "is Meta or Google really driving our sales",
+      "belongs_to": "attribution-analysis"
+    },
+    {
+      "prompt": "do we need server side GTM",
+      "belongs_to": "server-side-tracking"
+    },
+    {
+      "prompt": "build a utm link for our facebook ad",
+      "belongs_to": "utm-tracking"
+    }
+  ]
+}

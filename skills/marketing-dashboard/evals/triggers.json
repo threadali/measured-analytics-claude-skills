@@ -1,0 +1,24 @@
+{
+  "skill_name": "marketing-dashboard",
+  "should_trigger": [
+    "design a marketing KPI dashboard",
+    "build a looker studio report for our clients",
+    "which chart should I use for channel share",
+    "review our dashboard, nobody understands it",
+    "how should I lay out KPI tiles"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "write this month's performance summary for the board",
+      "belongs_to": "analytics-reporting"
+    },
+    {
+      "prompt": "what should we track on the new site",
+      "belongs_to": "measurement-plan"
+    },
+    {
+      "prompt": "write SQL for a daily summary table from the GA4 export",
+      "belongs_to": "ga4-bigquery"
+    }
+  ]
+}

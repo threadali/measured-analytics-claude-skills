@@ -1,0 +1,24 @@
+{
+  "skill_name": "data-reconciliation",
+  "should_trigger": [
+    "GA4 does not match shopify",
+    "why does meta report more purchases than GA4",
+    "google ads clicks are much higher than sessions",
+    "which revenue number is right, the CRM or analytics",
+    "reconcile GA4 transactions with our order export"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "which channel deserves the credit for this sale",
+      "belongs_to": "attribution-analysis"
+    },
+    {
+      "prompt": "the purchase event is not firing at all",
+      "belongs_to": "tracking-debugging"
+    },
+    {
+      "prompt": "compare this month to last month for the report",
+      "belongs_to": "analytics-reporting"
+    }
+  ]
+}

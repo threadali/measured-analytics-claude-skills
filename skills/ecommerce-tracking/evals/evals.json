@@ -1,0 +1,19 @@
+{
+  "skill_name": "ecommerce-tracking",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Here is our purchase push. Is it right? dataLayer.push({event:'purchase', ecommerce:{transaction_id:10482, value:'129.90', currency:'usd', items:[{item_name:'Table lamp', price:'39.95', quantity:1}]}})",
+      "expected_output": "A list of faults in the payload and a corrected push.",
+      "assertions": [
+        "Says value must be a number, not text",
+        "Says currency must be a three letter code in capitals such as USD",
+        "Says the item price must be a number",
+        "Recommends sending transaction_id as text or notes it is needed to remove repeats",
+        "Gives a corrected dataLayer push",
+        "Mentions clearing the ecommerce object before the push or protecting against the purchase firing twice"
+      ],
+      "files": []
+    }
+  ]
+}

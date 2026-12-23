@@ -1,0 +1,24 @@
+{
+  "skill_name": "traffic-drop-analysis",
+  "should_trigger": [
+    "why did our traffic drop last week",
+    "organic traffic fell 30 percent since the 12th, what happened",
+    "leads suddenly spiked on Tuesday, is it real",
+    "did the google update hit us",
+    "is this drop real or a tracking problem"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "where do users drop off in checkout",
+      "belongs_to": "funnel-analysis"
+    },
+    {
+      "prompt": "write the monthly performance report",
+      "belongs_to": "analytics-reporting"
+    },
+    {
+      "prompt": "the add to cart event stopped firing",
+      "belongs_to": "tracking-debugging"
+    }
+  ]
+}

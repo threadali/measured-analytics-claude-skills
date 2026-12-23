@@ -1,0 +1,19 @@
+{
+  "skill_name": "consent-mode",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We added a cookie banner last week. Now tags only fire after the visitor accepts and then reloads the page, and Google Ads shows a warning about consent signals. What is broken?",
+      "expected_output": "The cause of each symptom, the default and update commands, and tests.",
+      "assertions": [
+        "Says the banner saves the choice but does not send a consent update on the same page",
+        "Says the Google Ads warning points to ad_user_data and ad_personalization not being sent",
+        "Names all four consent signals",
+        "Shows or describes the default command set to denied before tags run and the update command on choice",
+        "Gives tests to confirm the fix, such as the consent tab in preview or the gcs value",
+        "Says this is not legal advice or leaves the legal decision to the owner"
+      ],
+      "files": []
+    }
+  ]
+}

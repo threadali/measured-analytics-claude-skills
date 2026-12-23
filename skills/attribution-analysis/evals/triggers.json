@@ -1,0 +1,24 @@
+{
+  "skill_name": "attribution-analysis",
+  "should_trigger": [
+    "is meta or google really driving our sales",
+    "the ad platforms claim more sales than we actually had",
+    "last click vs data driven attribution, which should we use",
+    "what is our blended ROAS and should we move budget",
+    "how do we measure incrementality for facebook ads"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "the meta pixel is not recording purchases",
+      "belongs_to": "conversion-tracking"
+    },
+    {
+      "prompt": "build utm links for the spring campaign",
+      "belongs_to": "utm-tracking"
+    },
+    {
+      "prompt": "GA4 orders do not match Shopify orders",
+      "belongs_to": "data-reconciliation"
+    }
+  ]
+}

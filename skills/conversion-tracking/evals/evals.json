@@ -1,0 +1,18 @@
+{
+  "skill_name": "conversion-tracking",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Google Ads reports 140 purchases this month but the store had 96. We import the GA4 purchase key event into Google Ads and we also have the Google Ads purchase tag in GTM. Both are primary. What is wrong and how do I fix it?",
+      "expected_output": "Diagnosis of double counting from two primary actions, the fix and how to verify.",
+      "assertions": [
+        "Identifies that two primary conversion actions for the same purchase cause double counting",
+        "Recommends keeping one as primary and setting the other to secondary or observe only, or removing it",
+        "Mentions passing an order or transaction id so repeats are removed",
+        "Says to compare platform counts with the backend after the change",
+        "Warns that changing the primary action affects bidding or learning, or that the new number is a new baseline"
+      ],
+      "files": []
+    }
+  ]
+}

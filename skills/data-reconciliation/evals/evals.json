@@ -1,0 +1,18 @@
+{
+  "skill_name": "data-reconciliation",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "GA4 shows 187 purchases for November and our store shows 240. My boss wants to know which is right and whether tracking is broken.",
+      "expected_output": "The expected direction of the gap, alignment checks, how to match by id, and the system of record.",
+      "assertions": [
+        "Says the store is the record of orders and revenue",
+        "Says GA4 being lower is the expected direction and names causes such as declined cookies, blockers or payment redirects",
+        "Lists alignment checks such as dates and time zone, test or cancelled orders, or orders taken off the site",
+        "Recommends matching orders by transaction id from both exports, or the script, to find what is missing",
+        "Recommends looking for a pattern in the missing orders such as payment method or device"
+      ],
+      "files": []
+    }
+  ]
+}

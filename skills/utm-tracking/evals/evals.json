@@ -1,0 +1,18 @@
+{
+  "skill_name": "utm-tracking",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Check these links before our campaign goes out: https://example.com/sale?utm_source=Facebook&utm_medium=Paid Social&utm_campaign=Spring-Sale and https://example.com/sale?utm_souce=newsletter&utm_medium=email&utm_campaign=spring_sale",
+      "expected_output": "Each fault named and fixed links.",
+      "assertions": [
+        "Flags the capital letters and says GA4 treats differently cased values as different",
+        "Flags the space in the medium",
+        "Flags the misspelt utm_souce parameter and that utm_source is missing",
+        "Flags that the campaign is written two ways across the links",
+        "Gives corrected links in lowercase with a consistent campaign name"
+      ],
+      "files": []
+    }
+  ]
+}

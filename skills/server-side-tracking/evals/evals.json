@@ -1,0 +1,17 @@
+{
+  "skill_name": "server-side-tracking",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We spend about 300 dollars a month on Meta ads for a local bakery. An agency says we must move to server side tracking and the Conversions API. Our pixel currently fires on the order button click. Should we?",
+      "expected_output": "A verdict that it is not worth it yet, with the reason and what to fix first.",
+      "assertions": [
+        "Gives a clear verdict that server side tracking is not worth it now, or not yet",
+        "Says to fix the browser setup first, in particular firing on confirmed orders instead of a button click",
+        "Mentions the ongoing hosting cost or upkeep as a reason",
+        "Says server side tracking does not bypass consent or is not a way to track people who declined"
+      ],
+      "files": []
+    }
+  ]
+}

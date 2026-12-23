@@ -1,0 +1,19 @@
+{
+  "skill_name": "ga4-bigquery",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write me a BigQuery query for sessions and users by day from our GA4 export for November 2026. Dataset is analytics_123456789 in project acme-data.",
+      "expected_output": "A query that filters by table suffix and counts sessions from both ids.",
+      "assertions": [
+        "The query filters on _TABLE_SUFFIX with the November dates",
+        "Sessions are counted from user_pseudo_id combined with ga_session_id",
+        "ga_session_id is read by unnesting event_params and taking int_value",
+        "Does not use SELECT *",
+        "Advises testing on one day first or checking the bytes scanned",
+        "Says the result may differ slightly from the GA4 interface and gives a reason"
+      ],
+      "files": []
+    }
+  ]
+}

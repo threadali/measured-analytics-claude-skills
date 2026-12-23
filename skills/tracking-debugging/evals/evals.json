@@ -1,0 +1,18 @@
+{
+  "skill_name": "tracking-debugging",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Since we published a new GTM version on 3 December our generate_lead count has doubled. The site was not changed. How do I find the cause?",
+      "expected_output": "A step by step chain check that isolates the container, with the likely causes and the retest.",
+      "assertions": [
+        "Walks the chain in order, the data layer, the container in preview, the network request and GA4",
+        "Points to the container version as the place to look, such as a second trigger on the tag",
+        "Says to check in preview how many times the tag fires for one form send",
+        "Says the data from the affected dates is doubled and must be treated with care in reports",
+        "Says to retest after the fix"
+      ],
+      "files": []
+    }
+  ]
+}

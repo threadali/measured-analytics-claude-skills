@@ -1,0 +1,19 @@
+{
+  "skill_name": "measurement-plan",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We are a small accounting firm. The site has a quote request form, a phone number and a pricing page. We run Google Ads and a newsletter. Nothing is tracked yet. Write us a tracking plan. We were going to call the events Quote Form Submit, signup and Phone Click.",
+      "expected_output": "A plan that starts from decisions, a KPI table, an event table with trigger, parameters, key event, purpose and owner, corrected event names and open questions.",
+      "assertions": [
+        "Asks or states what decisions the data will inform, as the first open question or the first step",
+        "Gives a tracking plan table whose columns include the event, its trigger, its parameters, whether it is a key event and its purpose",
+        "Replaces Quote Form Submit with the GA4 recommended event generate_lead, or another valid lowercase name with underscores, and says names cannot contain spaces",
+        "Replaces signup with the recommended event sign_up or explains that the recommended name should be used",
+        "Says the lead event should fire when the form is accepted, not on a button click",
+        "Marks only a small number of events as key events"
+      ],
+      "files": []
+    }
+  ]
+}

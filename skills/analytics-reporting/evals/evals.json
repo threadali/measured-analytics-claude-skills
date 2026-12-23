@@ -1,0 +1,19 @@
+{
+  "skill_name": "analytics-reporting",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write the monthly report for the owner. Last 28 days against the previous 28: sessions 30,952 against 28,918, leads 711 against 686, pipeline value 138,393 against 135,812. Same 28 days last year: sessions 25,178, leads 589.",
+      "expected_output": "A one page report with a headline, scorecard, drivers, next actions and data notes.",
+      "assertions": [
+        "Leads with a one sentence headline or conclusion",
+        "States sessions up about 7.0 percent and leads up about 3.6 percent on the previous period",
+        "States leads up about 20.7 percent on last year",
+        "Notes that the lead rate slipped because leads grew more slowly than traffic",
+        "Ends with next actions that have an owner or a date",
+        "Includes data notes or says what is not known"
+      ],
+      "files": []
+    }
+  ]
+}

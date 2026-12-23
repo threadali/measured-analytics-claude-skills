@@ -1,0 +1,19 @@
+{
+  "skill_name": "ga4-setup",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I just created a GA4 property for our store at example.com. Checkout runs on checkout.example-pay.com and customers pay through an external payment page. What should I set up before we launch on Monday?",
+      "expected_output": "A settings sheet in order, with retention, internal traffic, the domain list, unwanted referrals, key events, links and arrival checks.",
+      "assertions": [
+        "Says to set event data retention to 14 months and that the default is 2 months",
+        "Says to list the checkout domain for cross domain measurement",
+        "Says to add the payment provider to the unwanted referrals list so sales are not credited to it",
+        "Covers an internal traffic filter",
+        "Says to link BigQuery or other products early because some settings or exports do not apply backwards",
+        "Gives steps to check that data arrives, such as DebugView or a test order"
+      ],
+      "files": []
+    }
+  ]
+}
